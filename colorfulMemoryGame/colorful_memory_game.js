@@ -89,4 +89,4 @@ function startGameTimer(timeLeft) {
     },1000);
 }
 
-startbtn.addEventListener('click', startGame);()
+startbtn.addEventListener('click', startGame);
